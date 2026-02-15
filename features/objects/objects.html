@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Destructuring Objects</title>
+    <link rel="stylesheet" href="objects.css">
+
+    <!-- Fuente moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="navbar">
+        <div class="nav-logo">JS Practice</div>
+        <ul class="nav-links">
+            <li><a href="../crud/crud.html">CRUD</a></li>
+            <li><a href="../callback/callback.html">Callbacks</a></li>
+            <li><a href="../promise/promise.html">Promises</a></li>
+            <li><a href="../async/async.html">Async/Await</a></li>
+            <li class="active"><a href="objects.html">Objects</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <div class="objects-container">
+        <h1>Destructuring Objects</h1>
+        <p>
+            Destructuring es una forma de extraer propiedades de un objeto
+            y guardarlas en variables de manera más sencilla.
+        </p>
+
+        <input type="text" id="name" placeholder="Nombre completo">
+        <input type="number" id="age" placeholder="Edad">
+        <input type="text" id="city" placeholder="Ciudad">
+        <input type="text" id="profession" placeholder="Profesión">
+
+        <button onclick="extraerDatos()">Extraer Datos</button>
+
+        <div id="resultado"></div>
+    </div>
+
+<script src="objects.js"></script>
+</body>
+</html>
+

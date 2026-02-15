@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #030ed7, #1082da);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #1e1e2f;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.nav-logo {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #bdbdfc;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ffffff;
+}
+
+.nav-links .active a {
+    color: #ffffff;
+    border-bottom: 2px solid #8f94fb;
+    padding-bottom: 4px;
+}
+
+/* CONTENEDOR GENERAL */
+.container {
+    width: 900px;
+    background: #f5f6fa;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    margin-top: 90px;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2c2c54;
+}
+
+/* Zona de búsqueda */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #4e54c8;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #3b3fc1;
+}
+
+/* Resultado */
+#resultado {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Contenedor de tarjetas */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Tarjeta */
+.card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Título tarjeta */
+.card h2 {
+    margin-bottom: 15px;
+    color: #4e54c8;
+    text-align: center;
+}
+
+/* Lista */
+.card ul {
+    list-style: none;
+}
+
+.card li {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #f1f3f8;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+}

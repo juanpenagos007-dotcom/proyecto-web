@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Datos - Registro de Personas</title>
+    <link rel="stylesheet" href="crud.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-logo">JS Practice</div>
+    <ul class="nav-links">
+        <li><a href="crud.html" class="active">CRUD</a></li>
+        <li><a href="../callback/callback.html">Callback</a></li>
+        <li><a href="../promise/promise.html">Promise</a></li>
+        <li><a href="../async/async.html">Async/Await</a></li>
+        <li><a href="../objects/objects.html">Objects</a></li>
+    </ul>
+</nav>
+
+
+    <div class="container">
+        <header class="header">
+            <h1><i class="icon">📊</i> CRUD Datos</h1>
+            <p class="subtitle">Sistema de gestión de información de personas</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Panel izquierdo: Formulario -->
+            <section class="form-section">
+                <div class="card">
+                    <h2 class="section-title">
+                        <i class="icon">📝</i> Formulario de Creación
+                    </h2>
+                    
+                    <form class="crud-form">
+                        <div class="form-group">
+                            <label for="fullName" class="form-label">Nombre Completo</label>
+                            <input type="text" id="fullName" class="form-input" placeholder="Ej: Juan Pérez">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="document" class="form-label">Documento</label>
+                            <input type="text" id="document" class="form-input" placeholder="Ej: 123456789">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="username" class="form-label">Usuario</label>
+                            <input type="text" id="username" class="form-input" placeholder="Ej: jperez">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Correo Electrónico</label>
+                            <input type="email" id="email" class="form-input" placeholder="Ej: ejemplo@correo.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="settings" class="form-label">Ajustes</label>
+                            <select id="settings" class="form-select">
+                                <option value="" disabled selected>Seleccionar ajuste</option>
+                                <option value="active">Activo</option>
+                                <option value="inactive">Inactivo</option>
+                                <option value="pending">Pendiente</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" onclick="limpiarFormulario()">Cancelar</button>
+
+                            <button type="button" class="btn btn-primary" onclick="guardar()">Guardar</button>
+
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Panel derecho: Tabla de registros -->
+            <section class="table-section">
+                <div class="card">
+                    <h2 class="section-title">
+                        <i class="icon">📋</i> Registro de Datos
+                    </h2>
+                    
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Nombre</th>
+                                    <th>Documento</th>
+                                    <th>Usuario</th>
+                                    <th>Estado</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="tablaBody"></tbody>
+
+                        </table>
+                    </div>
+                    
+                    <div class="table-info">
+                        <div class="pagination">
+                            <button class="pagination-btn">❮</button>
+                            <button class="pagination-btn active">1</button>
+                            <button class="pagination-btn">2</button>
+                            <button class="pagination-btn">3</button>
+                            <button class="pagination-btn">❯</button>
+                        </div>
+                
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>©Sistema CRUD Datos</p>
+            <p>Diseño de Interfaz</p>
+        </footer>
+    </div>
+<script src="crud.js"></script>
+
+</body>
+</html>

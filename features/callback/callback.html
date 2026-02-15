@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Búsqueda de País</title>
+    <link rel="stylesheet" href="callback.css">
+</head>
+<body> 
+
+<nav class="navbar">
+    <div class="nav-logo">JS Practice</div>
+    <ul class="nav-links">
+        <li><a href="../crud/crud.html">CRUD</a></li>
+        <li><a href="callback.html" class="active">Callback</a></li>
+        <li><a href="../promise/promise.html">Promise</a></li>
+        <li><a href="../async/async.html">Async/Await</a></li>
+        <li><a href="../objects/objects.html">Objects</a></li>
+    </ul>
+</nav>
+
+
+    <div class="container">
+        <h1>Búsqueda de Países</h1>
+
+        <div class="search-box">
+            <input type="text" id="paisInput" placeholder="Ingrese un país">
+            <button id="buscarBtn">Buscar</button>
+        </div>
+
+        <p id="resultado"></p>
+
+        <div class="cards">
+            <div class="card">
+                <h2>Base de Datos 1</h2>
+                <ul id="bd1"></ul>
+            </div>
+
+            <div class="card">
+                <h2>Base de Datos 2</h2>
+                <ul id="bd2"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="callback.js"></script>
+</body>
+
+</html>
