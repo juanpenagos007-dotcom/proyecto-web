@@ -54,6 +54,32 @@ Objects
 
 Cada sección contiene ejemplos prácticos aplicando el concepto correspondiente.
 
+/proyecto-web
+│
+├── index.html
+│
+├── publico
+│   └── imagen
+│
+├── css
+│   └── styles.css
+│
+├── crud
+│   └── crud.html
+│
+├── callbacks
+│   └── callbacks.html
+│
+├── promises
+│   └── promises.html
+│
+├── asyncawait
+│   └── asyncawait.html
+│
+└── objects
+    └── objects.html
+
+
 🚀 Funcionalidades implementadas
 
 Sistema CRUD en JavaScript
